@@ -1,6 +1,10 @@
 ## Endpoints
+
 ### Accounts
-* **GET /api/account/**
+
+- **GET /api/account/**
+
 ### Submissions
-* **GET /api/submissions**
-* **POST /api/submissions**
+
+- **GET /api/submissions**
+- **POST /api/submissions**
